@@ -2,7 +2,7 @@
 
 Este repositorio contiene el paquete del proyecto (`jueves_pruebas.tar.gz`) junto con la guía para levantarlo en entorno local.
 
-## Ejecución paso a paso
+## Ejecución paso a paso desde Windows
 
 ### 1. Descomprimir el paquete
 
@@ -60,5 +60,59 @@ Para detener los contenedores (recuerda ejecutarlo posicionado en la raíz de `j
 ```bash
 docker compose down
 ```
+
+### 6. Ver desde Linux
+
+Descargado el contenido, verificacion, ver la ruta y listar el contenido:
+```bash
+pwd
+ls -la
+```
+<img width="796" height="221" alt="image" src="https://github.com/user-attachments/assets/66f2b151-02f2-4e45-99b2-c39ef54d1171" />
+
+### 7. Ejecutar los contenedores
+
+Ejecutar el contendor y visualizar si esta ejecutandose:
+```bash
+docker compose up -d
+docker ps
+```
+<img width="1645" height="526" alt="image" src="https://github.com/user-attachments/assets/500e05e7-2969-4814-b80d-ca0b159b8600" />
+
+### 7. Ejecutar el front
+
+Ejecutar el contendor y visualizar si esta ejecutandose:
+```bash
+cd /app-usuarios
+npx expo start -c
+```
+- 
+<img width="943" height="613" alt="image" src="https://github.com/user-attachments/assets/ae2fa1ef-08ec-42e9-97f0-8cbfdc11c84d" />
+
+### 8. Ver el sistema ejecutandose
+
+Ejecutar el contendor y visualizar si esta ejecutandose:
+```bash
+cd /app-usuarios
+npx expo start -c
+-w (abrira el navegador para visuizarse y escaneando el codigo QR )
+
+```
+- se recomienda tener instalo ExpoGo desde la PlayStore y escanee el codigo QR
+-inicio de sesion
+
+<img width="943" height="613" alt="image" src="https://github.com/user-attachments/assets/9e614f4e-5d39-42fb-b9a8-314432060225" />
+-panel
+
+<img width="871" height="969" alt="image" src="https://github.com/user-attachments/assets/1a4b2b51-507b-4396-9ab6-b1ef90042297" />
+
+-bitacora
+<img width="1133" height="970" alt="image" src="https://github.com/user-attachments/assets/4edcea12-6094-4df6-aafe-f42e933b8dc3" />
+
+Desde el movil:
+
+<img width="716" height="1600" alt="image" src="https://github.com/user-attachments/assets/0f0b914f-bd10-4b74-911d-977338a6ca1a" />
+- panel
+<img width="716" height="1600" alt="image" src="https://github.com/user-attachments/assets/cd5c2345-605c-43f5-a68c-4da1ad830543" />
 
 ...
